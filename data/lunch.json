@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-30T15:07:25.392Z",
-  "vecka": 49,
+  "updated": "2026-12-07T14:57:41.271Z",
+  "vecka": 50,
   "dagar": {
     "Måndag": {
-      "lunch": "Kycklinglasagne",
-      "gront": "Nudelwok med sweetchili"
+      "lunch": "Kycklingfilé, currysås, ris",
+      "gront": "Broccolisås med parmesanost, pasta"
     },
     "Tisdag": {
-      "lunch": "Stekt spätta, remouladsås, potatis",
-      "gront": "Asiatisk vegogryta, ris"
+      "lunch": "Hummergratinerad sej, potatismos",
+      "gront": ""
     },
     "Onsdag": {
-      "lunch": "Helstekt karré, steksås, stekt potatis",
-      "gront": "Tacogratäng med nachochips"
+      "lunch": "Färsruta med fetaost, tzatziki, klyftpotatis",
+      "gront": "Blomkålsgryta med kokosmjölk, bulgur"
     },
     "Torsdag": {
-      "lunch": "Köttfärssoppa",
-      "gront": "Kikärtsbiffar, kall paprikasås,tabbouleh"
+      "lunch": "Fisksoppa Gunilla, aioli",
+      "gront": "Champinjonsoppa med vitlök"
     },
     "Fredag": {
-      "lunch": "BBQ-kryddad kycklinglårfilé, potatisgratäng",
-      "gront": "Pastagratäng med svamp och soltorkad tomat"
+      "lunch": "Lasagne",
+      "gront": "Vårrullar, kall sweet chilisås, ris"
     }
   }
 }
