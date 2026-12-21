@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-14T20:37:43.052Z",
-  "vecka": 51,
+  "updated": "2026-12-21T11:39:22.817Z",
+  "vecka": 52,
   "dagar": {
     "Måndag": {
-      "lunch": "Stekt kycklingfilé, rotfruktsgratäng med linser",
-      "gront": "Nudelwok med kokosmjölk"
+      "lunch": "Kycklingwok i sötsur sås, ris",
+      "gront": ""
     },
     "Tisdag": {
-      "lunch": "Panerad sejfilé, kall dillsås, potatis",
-      "gront": "Mangogryta med vegobitar, bulgur"
+      "lunch": "Fiskgratäng med tomat, curry och vitlök, potatis",
+      "gront": ""
     },
     "Onsdag": {
-      "lunch": "Pannbiff, gräddsås, potatis",
-      "gront": "Chili sin carne, ris"
+      "lunch": "Kålpudding, gräddsås, potatis",
+      "gront": "Indisk kikärtsgryta, naanbröd"
     },
     "Torsdag": {
-      "lunch": "Kycklingsoppa med citron och timjan",
-      "gront": "Svamp – och bönbiff, örtrostade rotfrukter, mangochutneysås"
+      "lunch": "Julafton",
+      "gront": "Stängt"
     },
     "Fredag": {
-      "lunch": "Schnitzel, champinjonsås, stekt potatis",
-      "gront": ""
+      "lunch": "Juldagen",
+      "gront": "Stängt"
     }
   }
 }
